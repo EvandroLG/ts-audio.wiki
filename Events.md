@@ -1,7 +1,7 @@
 To listen to an event, use the following method:
 
 ```js
-audio.on(eventType: 'ready' | 'start' | 'state', callback: (param: { data: any }) => void)
+audio.on(eventType: string, callback: (param: { data: any }) => void)
 ```
 
 ### Event Types
