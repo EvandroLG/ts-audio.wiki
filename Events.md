@@ -18,4 +18,7 @@ Triggered as soon as the audio is played for the first time.
 
 * <code>state</code></br>
 Fires when the audio context's state changes.
-`data` returns the possible values: `suspended`, `running`, `closed`.
+`data` returns the possible values:
+  * `suspended`
+  * `running`
+  * `closed`.
