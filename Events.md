@@ -7,7 +7,11 @@ audio.on(eventType: string, callback: (param: { data: any }) => void)
 ## Event Types
 * <code>ready</code><br>
 Triggered after the audio file has been loaded and decoded.<br>
-`data` returns a `AudioBuffer` with the following properties: `duration`, `length`, `numberOfChannels`, `sampleRate`
+`data` returns a `AudioBuffer` with the following properties:
+  * `duration`
+  * `length`
+  * `numberOfChannels`
+  * `sampleRate`
 
 * <code>start</code><br>
 Triggered as soon as the audio is played for the first time.
