@@ -5,4 +5,4 @@
 * loop?: <code>boolean</code> (<code>false</code> by default)
 
 * shuffle?: <code>boolean</code> (<code>false</code> by default)<br>
-Shuffle the order of the audios passed by parameter before playing them.
+Shuffle the order of files passed by parameter before playing them.
