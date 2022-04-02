@@ -10,5 +10,8 @@ Stops the current audio and starts playing the previous one based in the list pr
 * playlist.<code>pause(): void</code><br>
 Pauses the Playlist and can be played again from the previous position by calling the `play` method.
 
+* playlist.<code>toggle(): void</code><br>
+Plays or pause the current audio.
+
 * playlist.<code>stop(): void</code><br>
 Stops playback immediately.
