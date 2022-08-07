@@ -8,5 +8,5 @@ Read-only property:
   * `suspended`: the audio has been suspended.
   * `running`: the audio is running.
   * `closed`: the audio has been closed.
-* audio.<code>audioCtx</code>: Returns the AudioContext object
+* audio.<code>audioCtx: AudioContext</code>
   
