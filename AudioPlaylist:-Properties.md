@@ -5,4 +5,4 @@ Both properties are `getter` and `setter`:
 
 Read-only property:
 * playlist.<code>audioCtx: AudioContext</code>
-  Returns AudioContext object as read-only property from the currently playing audio
+ Returns AudioContext object as read-only property from the currently playing audio
