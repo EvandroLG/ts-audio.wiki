@@ -10,7 +10,7 @@ const playlist = AudioPlaylist({
  files: { [songOne]: 1, [songTwo]: 5, [songThree]: 1 },
 });
 
-playlist.play(); // `songTwo` will execute five times more often than `songOne` and `songTree`
+playlist.play(); // `songTwo` will play five times more often than `songOne` and `songTree`
 ```
 
 * volume?: <code>number</code> (Range 0-1, <code>1</code> by default)
