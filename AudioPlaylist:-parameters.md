@@ -1,4 +1,4 @@
-* files: <code>string[] | { [key: string]: number }</code>
+* files: <code>string[] | { [key: string]: number }</code><br>
 If you pass files with a weighted structure, the playlist will be played in a loop and shuffled.
 ```js
 import { AudioPlaylist } from 'ts-audio';
