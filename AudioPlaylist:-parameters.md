@@ -1,4 +1,4 @@
-* files: <code>string[]</code>
+* files: <code>string[] | { [key: string]: number }</code>
 
 * volume?: <code>number</code> (Range 0-1, <code>1</code> by default)
 
