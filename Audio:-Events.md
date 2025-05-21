@@ -16,6 +16,9 @@ Triggered after the audio file has been loaded and decoded.<br>
 * <code>start</code><br>
 Triggered as soon as the audio is played for the first time.
 
+* <code>end</code><br>
+Triggered as soon as the audio playback is complete.
+
 * <code>state</code></br>
 Fires when the audio context's state changes.
 `data` returns the possible values:
