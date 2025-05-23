@@ -9,4 +9,6 @@ Read-only property:
   * `running`: the audio is running.
   * `closed`: the audio has been closed.
 * audio.<code>audioCtx: AudioContext</code>
+* audio.<code>duration: number</code>
+* audio.<code>currentTime: number</code>
   
